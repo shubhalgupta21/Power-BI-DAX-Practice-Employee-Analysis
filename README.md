@@ -62,17 +62,18 @@ Cards for total salary, average bonus, IT employee count, maximum Finance salary
 ### Page 2: Conditional Measures (Q6 to Q10)
 Cards for average salary of IT employees over 30, average bonus in Sales with 5+ years of experience, total salary of male HR employees, employees with 10+ leaves, and average salary of Good performers who joined after 2015. A bar chart shows average salary by department.
 
-![Page 2](images/page2_conditional_measures.png)
+![Page 2]
 
 ### Page 3: Calculated Columns (Q11 to Q15)
 A table showing the new columns (total compensation, experience level, performance flag, performance grade and age group), with bar charts of employee counts for each grouping.
 
-![Page 3](images/page3_calculated_columns.png)
+![Page 3]
 
 ### Page 4: CALCULATE and ALLEXCEPT (Q16 to Q20)
 Cards for Marketing average salary with fewer than 5 leaves, total bonus for Excellent performers in the USA, and average salary of India employees who joined before 2010. Tables show average salary by department (using `ALLEXCEPT`) and employees with more than 10 projects per manager.
 
-![Page 4](images/page4_calculate_allexcept.png)
+![Page 4]<img width="1280" height="800" alt="page-4" src="https://github.com/user-attachments/assets/500c8fe2-1b63-424d-8076-3e7110505628" />
+
 
 ## Key Results
 
